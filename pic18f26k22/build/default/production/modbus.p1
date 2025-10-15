@@ -1,0 +1,2378 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"15429 C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15429: extern volatile unsigned char TMR0H __attribute__((address(0xFD7)));
+[v _TMR0H `Vuc ~T0 @X0 0 e@4055 ]
+"15409
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15409: extern volatile unsigned char TMR0L __attribute__((address(0xFD6)));
+[v _TMR0L `Vuc ~T0 @X0 0 e@4054 ]
+"6838
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 6838: extern volatile unsigned char PORTC __attribute__((address(0xF82)));
+[v _PORTC `Vuc ~T0 @X0 0 e@3970 ]
+"47 ./modbus.h
+[; ;./modbus.h: 47: unsigned char checkCRC(void);
+[v _checkCRC `(uc ~T0 @X0 0 ef ]
+"52
+[; ;./modbus.h: 52: void readCoil(void);
+[v _readCoil `(v ~T0 @X0 0 ef ]
+"53
+[; ;./modbus.h: 53: void readInputCoil(void);
+[v _readInputCoil `(v ~T0 @X0 0 ef ]
+"49
+[; ;./modbus.h: 49: void readReg(void);
+[v _readReg `(v ~T0 @X0 0 ef ]
+"50
+[; ;./modbus.h: 50: void readInputReg(void);
+[v _readInputReg `(v ~T0 @X0 0 ef ]
+"54
+[; ;./modbus.h: 54: void writeCoil(void);
+[v _writeCoil `(v ~T0 @X0 0 ef ]
+"51
+[; ;./modbus.h: 51: void writeReg(void);
+[v _writeReg `(v ~T0 @X0 0 ef ]
+"57
+[; ;./modbus.h: 57: unsigned int generateCRC(unsigned char);
+[v _generateCRC `(ui ~T0 @X0 0 ef1`uc ]
+"7250 C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7250:     struct {
+[s S371 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S371 . LATA0 LATA1 LATA2 LATA3 LATA4 LATA5 LATA6 LATA7 ]
+"7260
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7260:     struct {
+[s S372 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S372 . LA0 LA1 LA2 LA3 LA4 LA5 LA6 LA7 ]
+"7249
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7249: typedef union {
+[u S370 `S371 1 `S372 1 ]
+[n S370 . . . ]
+"7271
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7271: extern volatile LATAbits_t LATAbits __attribute__((address(0xF89)));
+[v _LATAbits `VS370 ~T0 @X0 0 e@3977 ]
+"77 ./globe.h
+[; ;./globe.h: 77:        void value (unsigned char x);
+[v _value `(v ~T0 @X0 0 ef1`uc ]
+[v F192 `(v ~T0 @X0 1 tf1`ul ]
+"12 C:\Program Files\Microchip\xc8\v2.41\pic\include\builtins.h
+[v __delay `JF192 ~T0 @X0 0 e ]
+[p i __delay ]
+"54 C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 54: __asm("ANSELA equ 0F38h");
+[; <" ANSELA equ 0F38h ;# ">
+"99
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 99: __asm("ANSELB equ 0F39h");
+[; <" ANSELB equ 0F39h ;# ">
+"149
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 149: __asm("ANSELC equ 0F3Ah");
+[; <" ANSELC equ 0F3Ah ;# ">
+"200
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 200: __asm("PMD2 equ 0F3Dh");
+[; <" PMD2 equ 0F3Dh ;# ">
+"238
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 238: __asm("PMD1 equ 0F3Eh");
+[; <" PMD1 equ 0F3Eh ;# ">
+"303
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 303: __asm("PMD0 equ 0F3Fh");
+[; <" PMD0 equ 0F3Fh ;# ">
+"380
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 380: __asm("VREFCON2 equ 0F40h");
+[; <" VREFCON2 equ 0F40h ;# ">
+"385
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 385: __asm("DACCON1 equ 0F40h");
+[; <" DACCON1 equ 0F40h ;# ">
+"482
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 482: __asm("VREFCON1 equ 0F41h");
+[; <" VREFCON1 equ 0F41h ;# ">
+"487
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 487: __asm("DACCON0 equ 0F41h");
+[; <" DACCON0 equ 0F41h ;# ">
+"602
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 602: __asm("VREFCON0 equ 0F42h");
+[; <" VREFCON0 equ 0F42h ;# ">
+"607
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 607: __asm("FVRCON equ 0F42h");
+[; <" FVRCON equ 0F42h ;# ">
+"696
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 696: __asm("CTMUICON equ 0F43h");
+[; <" CTMUICON equ 0F43h ;# ">
+"701
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 701: __asm("CTMUICONH equ 0F43h");
+[; <" CTMUICONH equ 0F43h ;# ">
+"846
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 846: __asm("CTMUCONL equ 0F44h");
+[; <" CTMUCONL equ 0F44h ;# ">
+"851
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 851: __asm("CTMUCON1 equ 0F44h");
+[; <" CTMUCON1 equ 0F44h ;# ">
+"1000
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1000: __asm("CTMUCONH equ 0F45h");
+[; <" CTMUCONH equ 0F45h ;# ">
+"1005
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1005: __asm("CTMUCON0 equ 0F45h");
+[; <" CTMUCON0 equ 0F45h ;# ">
+"1112
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1112: __asm("SRCON1 equ 0F46h");
+[; <" SRCON1 equ 0F46h ;# ">
+"1174
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1174: __asm("SRCON0 equ 0F47h");
+[; <" SRCON0 equ 0F47h ;# ">
+"1245
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1245: __asm("CCPTMRS1 equ 0F48h");
+[; <" CCPTMRS1 equ 0F48h ;# ">
+"1297
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1297: __asm("CCPTMRS0 equ 0F49h");
+[; <" CCPTMRS0 equ 0F49h ;# ">
+"1371
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1371: __asm("T6CON equ 0F4Ah");
+[; <" T6CON equ 0F4Ah ;# ">
+"1442
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1442: __asm("PR6 equ 0F4Bh");
+[; <" PR6 equ 0F4Bh ;# ">
+"1462
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1462: __asm("TMR6 equ 0F4Ch");
+[; <" TMR6 equ 0F4Ch ;# ">
+"1482
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1482: __asm("T5GCON equ 0F4Dh");
+[; <" T5GCON equ 0F4Dh ;# ">
+"1577
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1577: __asm("T5CON equ 0F4Eh");
+[; <" T5CON equ 0F4Eh ;# ">
+"1686
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1686: __asm("TMR5 equ 0F4Fh");
+[; <" TMR5 equ 0F4Fh ;# ">
+"1693
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1693: __asm("TMR5L equ 0F4Fh");
+[; <" TMR5L equ 0F4Fh ;# ">
+"1713
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1713: __asm("TMR5H equ 0F50h");
+[; <" TMR5H equ 0F50h ;# ">
+"1733
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1733: __asm("T4CON equ 0F51h");
+[; <" T4CON equ 0F51h ;# ">
+"1804
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1804: __asm("PR4 equ 0F52h");
+[; <" PR4 equ 0F52h ;# ">
+"1824
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1824: __asm("TMR4 equ 0F53h");
+[; <" TMR4 equ 0F53h ;# ">
+"1844
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1844: __asm("CCP5CON equ 0F54h");
+[; <" CCP5CON equ 0F54h ;# ">
+"1908
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1908: __asm("CCPR5 equ 0F55h");
+[; <" CCPR5 equ 0F55h ;# ">
+"1915
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1915: __asm("CCPR5L equ 0F55h");
+[; <" CCPR5L equ 0F55h ;# ">
+"1935
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1935: __asm("CCPR5H equ 0F56h");
+[; <" CCPR5H equ 0F56h ;# ">
+"1955
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 1955: __asm("CCP4CON equ 0F57h");
+[; <" CCP4CON equ 0F57h ;# ">
+"2019
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2019: __asm("CCPR4 equ 0F58h");
+[; <" CCPR4 equ 0F58h ;# ">
+"2026
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2026: __asm("CCPR4L equ 0F58h");
+[; <" CCPR4L equ 0F58h ;# ">
+"2046
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2046: __asm("CCPR4H equ 0F59h");
+[; <" CCPR4H equ 0F59h ;# ">
+"2066
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2066: __asm("PSTR3CON equ 0F5Ah");
+[; <" PSTR3CON equ 0F5Ah ;# ">
+"2142
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2142: __asm("ECCP3AS equ 0F5Bh");
+[; <" ECCP3AS equ 0F5Bh ;# ">
+"2147
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2147: __asm("CCP3AS equ 0F5Bh");
+[; <" CCP3AS equ 0F5Bh ;# ">
+"2384
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2384: __asm("PWM3CON equ 0F5Ch");
+[; <" PWM3CON equ 0F5Ch ;# ">
+"2454
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2454: __asm("CCP3CON equ 0F5Dh");
+[; <" CCP3CON equ 0F5Dh ;# ">
+"2536
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2536: __asm("CCPR3 equ 0F5Eh");
+[; <" CCPR3 equ 0F5Eh ;# ">
+"2543
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2543: __asm("CCPR3L equ 0F5Eh");
+[; <" CCPR3L equ 0F5Eh ;# ">
+"2563
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2563: __asm("CCPR3H equ 0F5Fh");
+[; <" CCPR3H equ 0F5Fh ;# ">
+"2583
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2583: __asm("SLRCON equ 0F60h");
+[; <" SLRCON equ 0F60h ;# ">
+"2615
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2615: __asm("WPUB equ 0F61h");
+[; <" WPUB equ 0F61h ;# ">
+"2677
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2677: __asm("IOCB equ 0F62h");
+[; <" IOCB equ 0F62h ;# ">
+"2716
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2716: __asm("PSTR2CON equ 0F63h");
+[; <" PSTR2CON equ 0F63h ;# ">
+"2856
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2856: __asm("ECCP2AS equ 0F64h");
+[; <" ECCP2AS equ 0F64h ;# ">
+"2861
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 2861: __asm("CCP2AS equ 0F64h");
+[; <" CCP2AS equ 0F64h ;# ">
+"3098
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 3098: __asm("PWM2CON equ 0F65h");
+[; <" PWM2CON equ 0F65h ;# ">
+"3168
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 3168: __asm("CCP2CON equ 0F66h");
+[; <" CCP2CON equ 0F66h ;# ">
+"3250
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 3250: __asm("CCPR2 equ 0F67h");
+[; <" CCPR2 equ 0F67h ;# ">
+"3257
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 3257: __asm("CCPR2L equ 0F67h");
+[; <" CCPR2L equ 0F67h ;# ">
+"3277
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 3277: __asm("CCPR2H equ 0F68h");
+[; <" CCPR2H equ 0F68h ;# ">
+"3297
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 3297: __asm("SSP2CON3 equ 0F69h");
+[; <" SSP2CON3 equ 0F69h ;# ">
+"3359
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 3359: __asm("SSP2MSK equ 0F6Ah");
+[; <" SSP2MSK equ 0F6Ah ;# ">
+"3429
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 3429: __asm("SSP2CON2 equ 0F6Bh");
+[; <" SSP2CON2 equ 0F6Bh ;# ">
+"3574
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 3574: __asm("SSP2CON1 equ 0F6Ch");
+[; <" SSP2CON1 equ 0F6Ch ;# ">
+"3694
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 3694: __asm("SSP2STAT equ 0F6Dh");
+[; <" SSP2STAT equ 0F6Dh ;# ">
+"4094
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 4094: __asm("SSP2ADD equ 0F6Eh");
+[; <" SSP2ADD equ 0F6Eh ;# ">
+"4164
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 4164: __asm("SSP2BUF equ 0F6Fh");
+[; <" SSP2BUF equ 0F6Fh ;# ">
+"4184
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 4184: __asm("BAUDCON2 equ 0F70h");
+[; <" BAUDCON2 equ 0F70h ;# ">
+"4189
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 4189: __asm("BAUD2CON equ 0F70h");
+[; <" BAUD2CON equ 0F70h ;# ">
+"4446
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 4446: __asm("RCSTA2 equ 0F71h");
+[; <" RCSTA2 equ 0F71h ;# ">
+"4451
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 4451: __asm("RC2STA equ 0F71h");
+[; <" RC2STA equ 0F71h ;# ">
+"4734
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 4734: __asm("TXSTA2 equ 0F72h");
+[; <" TXSTA2 equ 0F72h ;# ">
+"4739
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 4739: __asm("TX2STA equ 0F72h");
+[; <" TX2STA equ 0F72h ;# ">
+"4986
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 4986: __asm("TXREG2 equ 0F73h");
+[; <" TXREG2 equ 0F73h ;# ">
+"4991
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 4991: __asm("TX2REG equ 0F73h");
+[; <" TX2REG equ 0F73h ;# ">
+"5024
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5024: __asm("RCREG2 equ 0F74h");
+[; <" RCREG2 equ 0F74h ;# ">
+"5029
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5029: __asm("RC2REG equ 0F74h");
+[; <" RC2REG equ 0F74h ;# ">
+"5062
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5062: __asm("SPBRG2 equ 0F75h");
+[; <" SPBRG2 equ 0F75h ;# ">
+"5067
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5067: __asm("SP2BRG equ 0F75h");
+[; <" SP2BRG equ 0F75h ;# ">
+"5100
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5100: __asm("SPBRGH2 equ 0F76h");
+[; <" SPBRGH2 equ 0F76h ;# ">
+"5105
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5105: __asm("SP2BRGH equ 0F76h");
+[; <" SP2BRGH equ 0F76h ;# ">
+"5138
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5138: __asm("CM2CON1 equ 0F77h");
+[; <" CM2CON1 equ 0F77h ;# ">
+"5143
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5143: __asm("CM12CON equ 0F77h");
+[; <" CM12CON equ 0F77h ;# ">
+"5260
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5260: __asm("CM2CON0 equ 0F78h");
+[; <" CM2CON0 equ 0F78h ;# ">
+"5265
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5265: __asm("CM2CON equ 0F78h");
+[; <" CM2CON equ 0F78h ;# ">
+"5540
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5540: __asm("CM1CON0 equ 0F79h");
+[; <" CM1CON0 equ 0F79h ;# ">
+"5545
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5545: __asm("CM1CON equ 0F79h");
+[; <" CM1CON equ 0F79h ;# ">
+"5962
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5962: __asm("PIE4 equ 0F7Ah");
+[; <" PIE4 equ 0F7Ah ;# ">
+"5994
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 5994: __asm("PIR4 equ 0F7Bh");
+[; <" PIR4 equ 0F7Bh ;# ">
+"6026
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 6026: __asm("IPR4 equ 0F7Ch");
+[; <" IPR4 equ 0F7Ch ;# ">
+"6066
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 6066: __asm("PIE5 equ 0F7Dh");
+[; <" PIE5 equ 0F7Dh ;# ">
+"6098
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 6098: __asm("PIR5 equ 0F7Eh");
+[; <" PIR5 equ 0F7Eh ;# ">
+"6130
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 6130: __asm("IPR5 equ 0F7Fh");
+[; <" IPR5 equ 0F7Fh ;# ">
+"6176
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 6176: __asm("PORTA equ 0F80h");
+[; <" PORTA equ 0F80h ;# ">
+"6467
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 6467: __asm("PORTB equ 0F81h");
+[; <" PORTB equ 0F81h ;# ">
+"6840
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 6840: __asm("PORTC equ 0F82h");
+[; <" PORTC equ 0F82h ;# ">
+"7171
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7171: __asm("PORTE equ 0F84h");
+[; <" PORTE equ 0F84h ;# ">
+"7246
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7246: __asm("LATA equ 0F89h");
+[; <" LATA equ 0F89h ;# ">
+"7358
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7358: __asm("LATB equ 0F8Ah");
+[; <" LATB equ 0F8Ah ;# ">
+"7470
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7470: __asm("LATC equ 0F8Bh");
+[; <" LATC equ 0F8Bh ;# ">
+"7582
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7582: __asm("TRISA equ 0F92h");
+[; <" TRISA equ 0F92h ;# ">
+"7587
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7587: __asm("DDRA equ 0F92h");
+[; <" DDRA equ 0F92h ;# ">
+"7804
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7804: __asm("TRISB equ 0F93h");
+[; <" TRISB equ 0F93h ;# ">
+"7809
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 7809: __asm("DDRB equ 0F93h");
+[; <" DDRB equ 0F93h ;# ">
+"8026
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8026: __asm("TRISC equ 0F94h");
+[; <" TRISC equ 0F94h ;# ">
+"8031
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8031: __asm("DDRC equ 0F94h");
+[; <" DDRC equ 0F94h ;# ">
+"8248
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8248: __asm("TRISE equ 0F96h");
+[; <" TRISE equ 0F96h ;# ">
+"8269
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8269: __asm("OSCTUNE equ 0F9Bh");
+[; <" OSCTUNE equ 0F9Bh ;# ">
+"8339
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8339: __asm("HLVDCON equ 0F9Ch");
+[; <" HLVDCON equ 0F9Ch ;# ">
+"8344
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8344: __asm("LVDCON equ 0F9Ch");
+[; <" LVDCON equ 0F9Ch ;# ">
+"8619
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8619: __asm("PIE1 equ 0F9Dh");
+[; <" PIE1 equ 0F9Dh ;# ">
+"8696
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8696: __asm("PIR1 equ 0F9Eh");
+[; <" PIR1 equ 0F9Eh ;# ">
+"8773
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8773: __asm("IPR1 equ 0F9Fh");
+[; <" IPR1 equ 0F9Fh ;# ">
+"8850
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8850: __asm("PIE2 equ 0FA0h");
+[; <" PIE2 equ 0FA0h ;# ">
+"8936
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 8936: __asm("PIR2 equ 0FA1h");
+[; <" PIR2 equ 0FA1h ;# ">
+"9022
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9022: __asm("IPR2 equ 0FA2h");
+[; <" IPR2 equ 0FA2h ;# ">
+"9108
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9108: __asm("PIE3 equ 0FA3h");
+[; <" PIE3 equ 0FA3h ;# ">
+"9218
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9218: __asm("PIR3 equ 0FA4h");
+[; <" PIR3 equ 0FA4h ;# ">
+"9296
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9296: __asm("IPR3 equ 0FA5h");
+[; <" IPR3 equ 0FA5h ;# ">
+"9374
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9374: __asm("EECON1 equ 0FA6h");
+[; <" EECON1 equ 0FA6h ;# ">
+"9440
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9440: __asm("EECON2 equ 0FA7h");
+[; <" EECON2 equ 0FA7h ;# ">
+"9460
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9460: __asm("EEDATA equ 0FA8h");
+[; <" EEDATA equ 0FA8h ;# ">
+"9480
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9480: __asm("EEADR equ 0FA9h");
+[; <" EEADR equ 0FA9h ;# ">
+"9550
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9550: __asm("EEADRH equ 0FAAh");
+[; <" EEADRH equ 0FAAh ;# ">
+"9584
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9584: __asm("RCSTA1 equ 0FABh");
+[; <" RCSTA1 equ 0FABh ;# ">
+"9589
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9589: __asm("RCSTA equ 0FABh");
+[; <" RCSTA equ 0FABh ;# ">
+"9593
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 9593: __asm("RC1STA equ 0FABh");
+[; <" RC1STA equ 0FABh ;# ">
+"10040
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10040: __asm("TXSTA1 equ 0FACh");
+[; <" TXSTA1 equ 0FACh ;# ">
+"10045
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10045: __asm("TXSTA equ 0FACh");
+[; <" TXSTA equ 0FACh ;# ">
+"10049
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10049: __asm("TX1STA equ 0FACh");
+[; <" TX1STA equ 0FACh ;# ">
+"10415
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10415: __asm("TXREG1 equ 0FADh");
+[; <" TXREG1 equ 0FADh ;# ">
+"10420
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10420: __asm("TXREG equ 0FADh");
+[; <" TXREG equ 0FADh ;# ">
+"10424
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10424: __asm("TX1REG equ 0FADh");
+[; <" TX1REG equ 0FADh ;# ">
+"10493
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10493: __asm("RCREG1 equ 0FAEh");
+[; <" RCREG1 equ 0FAEh ;# ">
+"10498
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10498: __asm("RCREG equ 0FAEh");
+[; <" RCREG equ 0FAEh ;# ">
+"10502
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10502: __asm("RC1REG equ 0FAEh");
+[; <" RC1REG equ 0FAEh ;# ">
+"10571
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10571: __asm("SPBRG1 equ 0FAFh");
+[; <" SPBRG1 equ 0FAFh ;# ">
+"10576
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10576: __asm("SPBRG equ 0FAFh");
+[; <" SPBRG equ 0FAFh ;# ">
+"10580
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10580: __asm("SP1BRG equ 0FAFh");
+[; <" SP1BRG equ 0FAFh ;# ">
+"10649
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10649: __asm("SPBRGH1 equ 0FB0h");
+[; <" SPBRGH1 equ 0FB0h ;# ">
+"10654
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10654: __asm("SPBRGH equ 0FB0h");
+[; <" SPBRGH equ 0FB0h ;# ">
+"10658
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10658: __asm("SP1BRGH equ 0FB0h");
+[; <" SP1BRGH equ 0FB0h ;# ">
+"10727
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10727: __asm("T3CON equ 0FB1h");
+[; <" T3CON equ 0FB1h ;# ">
+"10835
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10835: __asm("TMR3 equ 0FB2h");
+[; <" TMR3 equ 0FB2h ;# ">
+"10842
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10842: __asm("TMR3L equ 0FB2h");
+[; <" TMR3L equ 0FB2h ;# ">
+"10862
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10862: __asm("TMR3H equ 0FB3h");
+[; <" TMR3H equ 0FB3h ;# ">
+"10882
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10882: __asm("T3GCON equ 0FB4h");
+[; <" T3GCON equ 0FB4h ;# ">
+"10977
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10977: __asm("ECCP1AS equ 0FB6h");
+[; <" ECCP1AS equ 0FB6h ;# ">
+"10982
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 10982: __asm("ECCPAS equ 0FB6h");
+[; <" ECCPAS equ 0FB6h ;# ">
+"11359
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 11359: __asm("PWM1CON equ 0FB7h");
+[; <" PWM1CON equ 0FB7h ;# ">
+"11364
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 11364: __asm("PWMCON equ 0FB7h");
+[; <" PWMCON equ 0FB7h ;# ">
+"11613
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 11613: __asm("BAUDCON1 equ 0FB8h");
+[; <" BAUDCON1 equ 0FB8h ;# ">
+"11618
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 11618: __asm("BAUDCON equ 0FB8h");
+[; <" BAUDCON equ 0FB8h ;# ">
+"11622
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 11622: __asm("BAUDCTL equ 0FB8h");
+[; <" BAUDCTL equ 0FB8h ;# ">
+"11626
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 11626: __asm("BAUD1CON equ 0FB8h");
+[; <" BAUD1CON equ 0FB8h ;# ">
+"12287
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12287: __asm("PSTR1CON equ 0FB9h");
+[; <" PSTR1CON equ 0FB9h ;# ">
+"12292
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12292: __asm("PSTRCON equ 0FB9h");
+[; <" PSTRCON equ 0FB9h ;# ">
+"12437
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12437: __asm("T2CON equ 0FBAh");
+[; <" T2CON equ 0FBAh ;# ">
+"12508
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12508: __asm("PR2 equ 0FBBh");
+[; <" PR2 equ 0FBBh ;# ">
+"12528
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12528: __asm("TMR2 equ 0FBCh");
+[; <" TMR2 equ 0FBCh ;# ">
+"12548
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12548: __asm("CCP1CON equ 0FBDh");
+[; <" CCP1CON equ 0FBDh ;# ">
+"12630
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12630: __asm("CCPR1 equ 0FBEh");
+[; <" CCPR1 equ 0FBEh ;# ">
+"12637
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12637: __asm("CCPR1L equ 0FBEh");
+[; <" CCPR1L equ 0FBEh ;# ">
+"12657
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12657: __asm("CCPR1H equ 0FBFh");
+[; <" CCPR1H equ 0FBFh ;# ">
+"12677
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12677: __asm("ADCON2 equ 0FC0h");
+[; <" ADCON2 equ 0FC0h ;# ">
+"12748
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12748: __asm("ADCON1 equ 0FC1h");
+[; <" ADCON1 equ 0FC1h ;# ">
+"12816
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12816: __asm("ADCON0 equ 0FC2h");
+[; <" ADCON0 equ 0FC2h ;# ">
+"12941
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12941: __asm("ADRES equ 0FC3h");
+[; <" ADRES equ 0FC3h ;# ">
+"12948
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12948: __asm("ADRESL equ 0FC3h");
+[; <" ADRESL equ 0FC3h ;# ">
+"12968
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12968: __asm("ADRESH equ 0FC4h");
+[; <" ADRESH equ 0FC4h ;# ">
+"12988
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12988: __asm("SSP1CON2 equ 0FC5h");
+[; <" SSP1CON2 equ 0FC5h ;# ">
+"12993
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 12993: __asm("SSPCON2 equ 0FC5h");
+[; <" SSPCON2 equ 0FC5h ;# ">
+"13342
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 13342: __asm("SSP1CON1 equ 0FC6h");
+[; <" SSP1CON1 equ 0FC6h ;# ">
+"13347
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 13347: __asm("SSPCON1 equ 0FC6h");
+[; <" SSPCON1 equ 0FC6h ;# ">
+"13580
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 13580: __asm("SSP1STAT equ 0FC7h");
+[; <" SSP1STAT equ 0FC7h ;# ">
+"13585
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 13585: __asm("SSPSTAT equ 0FC7h");
+[; <" SSPSTAT equ 0FC7h ;# ">
+"14210
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14210: __asm("SSP1ADD equ 0FC8h");
+[; <" SSP1ADD equ 0FC8h ;# ">
+"14215
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14215: __asm("SSPADD equ 0FC8h");
+[; <" SSPADD equ 0FC8h ;# ">
+"14464
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14464: __asm("SSP1BUF equ 0FC9h");
+[; <" SSP1BUF equ 0FC9h ;# ">
+"14469
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14469: __asm("SSPBUF equ 0FC9h");
+[; <" SSPBUF equ 0FC9h ;# ">
+"14518
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14518: __asm("SSP1MSK equ 0FCAh");
+[; <" SSP1MSK equ 0FCAh ;# ">
+"14523
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14523: __asm("SSPMSK equ 0FCAh");
+[; <" SSPMSK equ 0FCAh ;# ">
+"14656
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14656: __asm("SSP1CON3 equ 0FCBh");
+[; <" SSP1CON3 equ 0FCBh ;# ">
+"14661
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14661: __asm("SSPCON3 equ 0FCBh");
+[; <" SSPCON3 equ 0FCBh ;# ">
+"14778
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14778: __asm("T1GCON equ 0FCCh");
+[; <" T1GCON equ 0FCCh ;# ">
+"14873
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14873: __asm("T1CON equ 0FCDh");
+[; <" T1CON equ 0FCDh ;# ">
+"14986
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14986: __asm("TMR1 equ 0FCEh");
+[; <" TMR1 equ 0FCEh ;# ">
+"14993
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 14993: __asm("TMR1L equ 0FCEh");
+[; <" TMR1L equ 0FCEh ;# ">
+"15013
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15013: __asm("TMR1H equ 0FCFh");
+[; <" TMR1H equ 0FCFh ;# ">
+"15033
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15033: __asm("RCON equ 0FD0h");
+[; <" RCON equ 0FD0h ;# ">
+"15166
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15166: __asm("WDTCON equ 0FD1h");
+[; <" WDTCON equ 0FD1h ;# ">
+"15194
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15194: __asm("OSCCON2 equ 0FD2h");
+[; <" OSCCON2 equ 0FD2h ;# ">
+"15251
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15251: __asm("OSCCON equ 0FD3h");
+[; <" OSCCON equ 0FD3h ;# ">
+"15334
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15334: __asm("T0CON equ 0FD5h");
+[; <" T0CON equ 0FD5h ;# ">
+"15404
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15404: __asm("TMR0 equ 0FD6h");
+[; <" TMR0 equ 0FD6h ;# ">
+"15411
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15411: __asm("TMR0L equ 0FD6h");
+[; <" TMR0L equ 0FD6h ;# ">
+"15431
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15431: __asm("TMR0H equ 0FD7h");
+[; <" TMR0H equ 0FD7h ;# ">
+"15451
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15451: __asm("STATUS equ 0FD8h");
+[; <" STATUS equ 0FD8h ;# ">
+"15522
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15522: __asm("FSR2 equ 0FD9h");
+[; <" FSR2 equ 0FD9h ;# ">
+"15529
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15529: __asm("FSR2L equ 0FD9h");
+[; <" FSR2L equ 0FD9h ;# ">
+"15549
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15549: __asm("FSR2H equ 0FDAh");
+[; <" FSR2H equ 0FDAh ;# ">
+"15556
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15556: __asm("PLUSW2 equ 0FDBh");
+[; <" PLUSW2 equ 0FDBh ;# ">
+"15576
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15576: __asm("PREINC2 equ 0FDCh");
+[; <" PREINC2 equ 0FDCh ;# ">
+"15596
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15596: __asm("POSTDEC2 equ 0FDDh");
+[; <" POSTDEC2 equ 0FDDh ;# ">
+"15616
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15616: __asm("POSTINC2 equ 0FDEh");
+[; <" POSTINC2 equ 0FDEh ;# ">
+"15636
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15636: __asm("INDF2 equ 0FDFh");
+[; <" INDF2 equ 0FDFh ;# ">
+"15656
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15656: __asm("BSR equ 0FE0h");
+[; <" BSR equ 0FE0h ;# ">
+"15663
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15663: __asm("FSR1 equ 0FE1h");
+[; <" FSR1 equ 0FE1h ;# ">
+"15670
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15670: __asm("FSR1L equ 0FE1h");
+[; <" FSR1L equ 0FE1h ;# ">
+"15690
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15690: __asm("FSR1H equ 0FE2h");
+[; <" FSR1H equ 0FE2h ;# ">
+"15697
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15697: __asm("PLUSW1 equ 0FE3h");
+[; <" PLUSW1 equ 0FE3h ;# ">
+"15717
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15717: __asm("PREINC1 equ 0FE4h");
+[; <" PREINC1 equ 0FE4h ;# ">
+"15737
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15737: __asm("POSTDEC1 equ 0FE5h");
+[; <" POSTDEC1 equ 0FE5h ;# ">
+"15757
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15757: __asm("POSTINC1 equ 0FE6h");
+[; <" POSTINC1 equ 0FE6h ;# ">
+"15777
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15777: __asm("INDF1 equ 0FE7h");
+[; <" INDF1 equ 0FE7h ;# ">
+"15797
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15797: __asm("WREG equ 0FE8h");
+[; <" WREG equ 0FE8h ;# ">
+"15835
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15835: __asm("FSR0 equ 0FE9h");
+[; <" FSR0 equ 0FE9h ;# ">
+"15842
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15842: __asm("FSR0L equ 0FE9h");
+[; <" FSR0L equ 0FE9h ;# ">
+"15862
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15862: __asm("FSR0H equ 0FEAh");
+[; <" FSR0H equ 0FEAh ;# ">
+"15869
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15869: __asm("PLUSW0 equ 0FEBh");
+[; <" PLUSW0 equ 0FEBh ;# ">
+"15889
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15889: __asm("PREINC0 equ 0FECh");
+[; <" PREINC0 equ 0FECh ;# ">
+"15909
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15909: __asm("POSTDEC0 equ 0FEDh");
+[; <" POSTDEC0 equ 0FEDh ;# ">
+"15929
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15929: __asm("POSTINC0 equ 0FEEh");
+[; <" POSTINC0 equ 0FEEh ;# ">
+"15949
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15949: __asm("INDF0 equ 0FEFh");
+[; <" INDF0 equ 0FEFh ;# ">
+"15969
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 15969: __asm("INTCON3 equ 0FF0h");
+[; <" INTCON3 equ 0FF0h ;# ">
+"16061
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16061: __asm("INTCON2 equ 0FF1h");
+[; <" INTCON2 equ 0FF1h ;# ">
+"16131
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16131: __asm("INTCON equ 0FF2h");
+[; <" INTCON equ 0FF2h ;# ">
+"16248
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16248: __asm("PROD equ 0FF3h");
+[; <" PROD equ 0FF3h ;# ">
+"16255
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16255: __asm("PRODL equ 0FF3h");
+[; <" PRODL equ 0FF3h ;# ">
+"16275
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16275: __asm("PRODH equ 0FF4h");
+[; <" PRODH equ 0FF4h ;# ">
+"16295
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16295: __asm("TABLAT equ 0FF5h");
+[; <" TABLAT equ 0FF5h ;# ">
+"16317
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16317: __asm("TBLPTR equ 0FF6h");
+[; <" TBLPTR equ 0FF6h ;# ">
+"16324
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16324: __asm("TBLPTRL equ 0FF6h");
+[; <" TBLPTRL equ 0FF6h ;# ">
+"16344
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16344: __asm("TBLPTRH equ 0FF7h");
+[; <" TBLPTRH equ 0FF7h ;# ">
+"16364
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16364: __asm("TBLPTRU equ 0FF8h");
+[; <" TBLPTRU equ 0FF8h ;# ">
+"16395
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16395: __asm("PCLAT equ 0FF9h");
+[; <" PCLAT equ 0FF9h ;# ">
+"16402
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16402: __asm("PC equ 0FF9h");
+[; <" PC equ 0FF9h ;# ">
+"16409
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16409: __asm("PCL equ 0FF9h");
+[; <" PCL equ 0FF9h ;# ">
+"16429
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16429: __asm("PCLATH equ 0FFAh");
+[; <" PCLATH equ 0FFAh ;# ">
+"16449
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16449: __asm("PCLATU equ 0FFBh");
+[; <" PCLATU equ 0FFBh ;# ">
+"16456
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16456: __asm("STKPTR equ 0FFCh");
+[; <" STKPTR equ 0FFCh ;# ">
+"16562
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16562: __asm("TOS equ 0FFDh");
+[; <" TOS equ 0FFDh ;# ">
+"16569
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16569: __asm("TOSL equ 0FFDh");
+[; <" TOSL equ 0FFDh ;# ">
+"16589
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16589: __asm("TOSH equ 0FFEh");
+[; <" TOSH equ 0FFEh ;# ">
+"16609
+[; ;C:\Program Files\Microchip\xc8\v2.41\pic\include\proc\pic18f26k22.h: 16609: __asm("TOSU equ 0FFFh");
+[; <" TOSU equ 0FFFh ;# ">
+"84 ./globe.h
+[; ;./globe.h: 84: char k,flag,write_flag;
+[v _k `uc ~T0 @X0 1 e ]
+[v _flag `uc ~T0 @X0 1 e ]
+[v _write_flag `uc ~T0 @X0 1 e ]
+"86
+[; ;./globe.h: 86: int txvalue,Time_out_veriyable;
+[v _txvalue `i ~T0 @X0 1 e ]
+[v _Time_out_veriyable `i ~T0 @X0 1 e ]
+"87
+[; ;./globe.h: 87:  char messageLength;
+[v _messageLength `uc ~T0 @X0 1 e ]
+"59 ./modbus.h
+[; ;./modbus.h: 59:   unsigned int holdingReg[50] = {0};
+[v _holdingReg `ui ~T0 @X0 -> 50 `i e ]
+[i _holdingReg
+:U ..
+-> -> 0 `i `ui
+..
+]
+"60
+[; ;./modbus.h: 60:  unsigned char coils[50]= {0};
+[v _coils `uc ~T0 @X0 -> 50 `i e ]
+[i _coils
+:U ..
+-> -> 0 `i `uc
+..
+]
+"61
+[; ;./modbus.h: 61:  volatile unsigned char response[125];
+[v _response `Vuc ~T0 @X0 -> 125 `i e ]
+"62
+[; ;./modbus.h: 62: volatile unsigned char received[125];
+[v _received `Vuc ~T0 @X0 -> 125 `i e ]
+"63
+[; ;./modbus.h: 63: char buff [];
+[v _buff `uc ~T0 @X0 -> -> 1 `i `ux e ]
+"31 modbus.c
+[; ;modbus.c: 31: void modbusDelay(void)
+[v _modbusDelay `(v ~T0 @X0 1 ef ]
+"32
+[; ;modbus.c: 32: {
+{
+[e :U _modbusDelay ]
+[f ]
+"34
+[; ;modbus.c: 34:   TMR0H = 0xF5;
+[e = _TMR0H -> -> 245 `i `uc ]
+"35
+[; ;modbus.c: 35:   TMR0L = 0xD7;
+[e = _TMR0L -> -> 215 `i `uc ]
+"36
+[; ;modbus.c: 36: }
+[e :UE 835 ]
+}
+"38
+[; ;modbus.c: 38: void clearResponse(void)
+[v _clearResponse `(v ~T0 @X0 1 ef ]
+"39
+[; ;modbus.c: 39: {
+{
+[e :U _clearResponse ]
+[f ]
+"40
+[; ;modbus.c: 40:     unsigned char i;
+[v _i `uc ~T0 @X0 1 a ]
+"41
+[; ;modbus.c: 41:     for(i=0;i<125;i++){
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `i -> 125 `i 837  ]
+[e $U 838  ]
+[e :U 837 ]
+{
+"42
+[; ;modbus.c: 42:       response[i] = 0;
+[e = *U + &U _response * -> _i `ux -> -> # *U &U _response `ui `ux -> -> 0 `i `uc ]
+"43
+[; ;modbus.c: 43:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `i -> 125 `i 837  ]
+[e :U 838 ]
+}
+"44
+[; ;modbus.c: 44: }
+[e :UE 836 ]
+}
+"46
+[; ;modbus.c: 46: void decodeIt(void)
+[v _decodeIt `(v ~T0 @X0 1 ef ]
+"47
+[; ;modbus.c: 47: {
+{
+[e :U _decodeIt ]
+[f ]
+"48
+[; ;modbus.c: 48:   if(received[0] == (PORTC & 0x1F) ){
+[e $ ! == -> *U + &U _received * -> -> -> 0 `i `ui `ux -> -> # *U &U _received `ui `ux `i & -> _PORTC `i -> 31 `i 841  ]
+{
+"51
+[; ;modbus.c: 51:     if(checkCRC()){
+[e $ ! != -> ( _checkCRC ..  `i -> 0 `i 842  ]
+{
+"55
+[; ;modbus.c: 55:       if(received[1] == 0x01){
+[e $ ! == -> *U + &U _received * -> -> -> 1 `i `ui `ux -> -> # *U &U _received `ui `ux `i -> 1 `i 843  ]
+{
+"57
+[; ;modbus.c: 57:         readCoil();
+[e ( _readCoil ..  ]
+"58
+[; ;modbus.c: 58:       }
+}
+[e $U 844  ]
+"59
+[; ;modbus.c: 59:       else if(received[1] == 0x02){
+[e :U 843 ]
+[e $ ! == -> *U + &U _received * -> -> -> 1 `i `ui `ux -> -> # *U &U _received `ui `ux `i -> 2 `i 845  ]
+{
+"60
+[; ;modbus.c: 60:         readInputCoil();
+[e ( _readInputCoil ..  ]
+"61
+[; ;modbus.c: 61:       }
+}
+[e $U 846  ]
+"62
+[; ;modbus.c: 62:       else if(received[1] == 0x03){
+[e :U 845 ]
+[e $ ! == -> *U + &U _received * -> -> -> 1 `i `ui `ux -> -> # *U &U _received `ui `ux `i -> 3 `i 847  ]
+{
+"63
+[; ;modbus.c: 63:           flag=0;
+[e = _flag -> -> 0 `i `uc ]
+"64
+[; ;modbus.c: 64:         readReg();
+[e ( _readReg ..  ]
+"65
+[; ;modbus.c: 65:       }
+}
+[e $U 848  ]
+"66
+[; ;modbus.c: 66:       else if(received[1] == 0x04){
+[e :U 847 ]
+[e $ ! == -> *U + &U _received * -> -> -> 1 `i `ui `ux -> -> # *U &U _received `ui `ux `i -> 4 `i 849  ]
+{
+"68
+[; ;modbus.c: 68:          flag=0;
+[e = _flag -> -> 0 `i `uc ]
+"69
+[; ;modbus.c: 69:         readInputReg();
+[e ( _readInputReg ..  ]
+"71
+[; ;modbus.c: 71:       }
+}
+[e $U 850  ]
+"72
+[; ;modbus.c: 72:       else if(received[1] == 0x05){
+[e :U 849 ]
+[e $ ! == -> *U + &U _received * -> -> -> 1 `i `ui `ux -> -> # *U &U _received `ui `ux `i -> 5 `i 851  ]
+{
+"74
+[; ;modbus.c: 74:         writeCoil();
+[e ( _writeCoil ..  ]
+"75
+[; ;modbus.c: 75:       }
+}
+[e $U 852  ]
+"76
+[; ;modbus.c: 76:       else if(received[1] == 0x06){
+[e :U 851 ]
+[e $ ! == -> *U + &U _received * -> -> -> 1 `i `ui `ux -> -> # *U &U _received `ui `ux `i -> 6 `i 853  ]
+{
+"78
+[; ;modbus.c: 78:         writeReg();
+[e ( _writeReg ..  ]
+"79
+[; ;modbus.c: 79:       }
+}
+[e $U 854  ]
+"80
+[; ;modbus.c: 80:       else{
+[e :U 853 ]
+{
+"81
+[; ;modbus.c: 81:         response[0] = 0;
+[e = *U + &U _response * -> -> -> 0 `i `ui `ux -> -> # *U &U _response `ui `ux -> -> 0 `i `uc ]
+"82
+[; ;modbus.c: 82:       }
+}
+[e :U 854 ]
+[e :U 852 ]
+[e :U 850 ]
+[e :U 848 ]
+[e :U 846 ]
+[e :U 844 ]
+"83
+[; ;modbus.c: 83:     }
+}
+[e :U 842 ]
+"84
+[; ;modbus.c: 84:   }
+}
+[e :U 841 ]
+"86
+[; ;modbus.c: 86: }
+[e :UE 840 ]
+}
+"88
+[; ;modbus.c: 88: void readReg(void)
+[v _readReg `(v ~T0 @X0 1 ef ]
+"89
+[; ;modbus.c: 89: {
+{
+[e :U _readReg ]
+[f ]
+"90
+[; ;modbus.c: 90:   unsigned int rr_Address = 0;
+[v _rr_Address `ui ~T0 @X0 1 a ]
+[e = _rr_Address -> -> 0 `i `ui ]
+"91
+[; ;modbus.c: 91:   unsigned int rr_numRegs = 0;
+[v _rr_numRegs `ui ~T0 @X0 1 a ]
+[e = _rr_numRegs -> -> 0 `i `ui ]
+"92
+[; ;modbus.c: 92:   unsigned char j = 3;
+[v _j `uc ~T0 @X0 1 a ]
+[e = _j -> -> 3 `i `uc ]
+"93
+[; ;modbus.c: 93:   unsigned int crc = 0;
+[v _crc `ui ~T0 @X0 1 a ]
+[e = _crc -> -> 0 `i `ui ]
+"94
+[; ;modbus.c: 94:   unsigned int i = 0;
+[v _i `ui ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `ui ]
+"97
+[; ;modbus.c: 97:   rr_Address = received[2];
+[e = _rr_Address -> *U + &U _received * -> -> -> 2 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"98
+[; ;modbus.c: 98:   rr_Address <<= 8;
+[e =<< _rr_Address -> -> 8 `i `ui ]
+"99
+[; ;modbus.c: 99:   rr_Address |= received[3];
+[e =| _rr_Address -> *U + &U _received * -> -> -> 3 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"102
+[; ;modbus.c: 102:   rr_numRegs = received[4];
+[e = _rr_numRegs -> *U + &U _received * -> -> -> 4 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"103
+[; ;modbus.c: 103:   rr_numRegs <<= 8;
+[e =<< _rr_numRegs -> -> 8 `i `ui ]
+"104
+[; ;modbus.c: 104:   rr_numRegs |= received[5];
+[e =| _rr_numRegs -> *U + &U _received * -> -> -> 5 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"106
+[; ;modbus.c: 106:   response[0] = (PORTC & 0x1F);
+[e = *U + &U _response * -> -> -> 0 `i `ui `ux -> -> # *U &U _response `ui `ux -> & -> _PORTC `i -> 31 `i `uc ]
+"107
+[; ;modbus.c: 107:   response[1] = 0x03;
+[e = *U + &U _response * -> -> -> 1 `i `ui `ux -> -> # *U &U _response `ui `ux -> -> 3 `i `uc ]
+"108
+[; ;modbus.c: 108:   response[2] = rr_numRegs*2;
+[e = *U + &U _response * -> -> -> 2 `i `ui `ux -> -> # *U &U _response `ui `ux -> * _rr_numRegs -> -> 2 `i `ui `uc ]
+"110
+[; ;modbus.c: 110:   for(i=rr_Address;i<(rr_Address + rr_numRegs);i++){
+{
+[e = _i _rr_Address ]
+[e $U 859  ]
+[e :U 856 ]
+{
+"111
+[; ;modbus.c: 111:     if(holdingReg[i] > 255){
+[e $ ! > *U + &U _holdingReg * -> _i `ux -> -> # *U &U _holdingReg `ui `ux -> -> 255 `i `ui 860  ]
+{
+"113
+[; ;modbus.c: 113:       response[j] = holdingReg[i] >> 8;
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> >> *U + &U _holdingReg * -> _i `ux -> -> # *U &U _holdingReg `ui `ux -> 8 `i `uc ]
+"114
+[; ;modbus.c: 114:       j++;
+[e ++ _j -> -> 1 `i `uc ]
+"115
+[; ;modbus.c: 115:       response[j] = holdingReg[i];
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> *U + &U _holdingReg * -> _i `ux -> -> # *U &U _holdingReg `ui `ux `uc ]
+"116
+[; ;modbus.c: 116:       j++;
+[e ++ _j -> -> 1 `i `uc ]
+"117
+[; ;modbus.c: 117:     }
+}
+[e $U 861  ]
+"118
+[; ;modbus.c: 118:     else{
+[e :U 860 ]
+{
+"119
+[; ;modbus.c: 119:       response[j] = 0x00;
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> -> 0 `i `uc ]
+"120
+[; ;modbus.c: 120:       j++;
+[e ++ _j -> -> 1 `i `uc ]
+"121
+[; ;modbus.c: 121:       response[j] = holdingReg[i];
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> *U + &U _holdingReg * -> _i `ux -> -> # *U &U _holdingReg `ui `ux `uc ]
+"122
+[; ;modbus.c: 122:       j++;
+[e ++ _j -> -> 1 `i `uc ]
+"123
+[; ;modbus.c: 123:     }
+}
+[e :U 861 ]
+"124
+[; ;modbus.c: 124:   }
+}
+[e ++ _i -> -> 1 `i `ui ]
+[e :U 859 ]
+[e $ < _i + _rr_Address _rr_numRegs 856  ]
+[e :U 857 ]
+}
+"125
+[; ;modbus.c: 125:   crc = generateCRC(j+2);
+[e = _crc ( _generateCRC (1 -> + -> _j `i -> 2 `i `uc ]
+"126
+[; ;modbus.c: 126:   response[j] = crc >> 8;
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> >> _crc -> 8 `i `uc ]
+"127
+[; ;modbus.c: 127:   j++;
+[e ++ _j -> -> 1 `i `uc ]
+"128
+[; ;modbus.c: 128:   response[j] = crc;
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> _crc `uc ]
+"129
+[; ;modbus.c: 129:   j+=2;
+[e =+ _j -> -> 2 `i `uc ]
+"131
+[; ;modbus.c: 131:   do { LATAbits.LATA5 = 1; } while(0);
+[e :U 864 ]
+{
+[e = . . _LATAbits 0 5 -> -> 1 `i `uc ]
+}
+[e :U 863 ]
+"132
+[; ;modbus.c: 132:   for(i=0;i!=j;i++){
+{
+[e = _i -> -> 0 `i `ui ]
+[e $U 868  ]
+[e :U 865 ]
+{
+"133
+[; ;modbus.c: 133:   value (response[i]);
+[e ( _value (1 *U + &U _response * -> _i `ux -> -> # *U &U _response `ui `ux ]
+"134
+[; ;modbus.c: 134:   _delay((unsigned long)((50)*(16000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 16000000 `l `d .4000000.0 `ul ]
+"135
+[; ;modbus.c: 135:   }
+}
+[e ++ _i -> -> 1 `i `ui ]
+[e :U 868 ]
+[e $ != _i -> _j `ui 865  ]
+[e :U 866 ]
+}
+"136
+[; ;modbus.c: 136:   do { LATAbits.LATA5 = 0; } while(0);
+[e :U 871 ]
+{
+[e = . . _LATAbits 0 5 -> -> 0 `i `uc ]
+}
+[e :U 870 ]
+"137
+[; ;modbus.c: 137:   j=0;
+[e = _j -> -> 0 `i `uc ]
+"142
+[; ;modbus.c: 142: }
+[e :UE 855 ]
+}
+"145
+[; ;modbus.c: 145: void readInputReg(void)
+[v _readInputReg `(v ~T0 @X0 1 ef ]
+"146
+[; ;modbus.c: 146: {
+{
+[e :U _readInputReg ]
+[f ]
+"147
+[; ;modbus.c: 147:   unsigned int rr_Address = 0;
+[v _rr_Address `ui ~T0 @X0 1 a ]
+[e = _rr_Address -> -> 0 `i `ui ]
+"148
+[; ;modbus.c: 148:   unsigned int rr_numRegs = 0;
+[v _rr_numRegs `ui ~T0 @X0 1 a ]
+[e = _rr_numRegs -> -> 0 `i `ui ]
+"149
+[; ;modbus.c: 149:   unsigned char j = 3;
+[v _j `uc ~T0 @X0 1 a ]
+[e = _j -> -> 3 `i `uc ]
+"150
+[; ;modbus.c: 150:   unsigned int crc = 0;
+[v _crc `ui ~T0 @X0 1 a ]
+[e = _crc -> -> 0 `i `ui ]
+"151
+[; ;modbus.c: 151:   unsigned int i = 0;
+[v _i `ui ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `ui ]
+"154
+[; ;modbus.c: 154:   rr_Address = received[2];
+[e = _rr_Address -> *U + &U _received * -> -> -> 2 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"155
+[; ;modbus.c: 155:   rr_Address <<= 8;
+[e =<< _rr_Address -> -> 8 `i `ui ]
+"156
+[; ;modbus.c: 156:   rr_Address |= received[3];
+[e =| _rr_Address -> *U + &U _received * -> -> -> 3 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"159
+[; ;modbus.c: 159:   rr_numRegs = received[4];
+[e = _rr_numRegs -> *U + &U _received * -> -> -> 4 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"160
+[; ;modbus.c: 160:   rr_numRegs <<= 8;
+[e =<< _rr_numRegs -> -> 8 `i `ui ]
+"161
+[; ;modbus.c: 161:   rr_numRegs |= received[5];
+[e =| _rr_numRegs -> *U + &U _received * -> -> -> 5 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"163
+[; ;modbus.c: 163:   response[0] = (PORTC & 0x1F);
+[e = *U + &U _response * -> -> -> 0 `i `ui `ux -> -> # *U &U _response `ui `ux -> & -> _PORTC `i -> 31 `i `uc ]
+"164
+[; ;modbus.c: 164:   response[1] = 0x04;
+[e = *U + &U _response * -> -> -> 1 `i `ui `ux -> -> # *U &U _response `ui `ux -> -> 4 `i `uc ]
+"165
+[; ;modbus.c: 165:   response[2] = rr_numRegs*2;
+[e = *U + &U _response * -> -> -> 2 `i `ui `ux -> -> # *U &U _response `ui `ux -> * _rr_numRegs -> -> 2 `i `ui `uc ]
+"167
+[; ;modbus.c: 167:   for(i=rr_Address;i<(rr_Address + rr_numRegs);i++){
+{
+[e = _i _rr_Address ]
+[e $U 876  ]
+[e :U 873 ]
+{
+"168
+[; ;modbus.c: 168:     if(holdingReg[i] > 255){
+[e $ ! > *U + &U _holdingReg * -> _i `ux -> -> # *U &U _holdingReg `ui `ux -> -> 255 `i `ui 877  ]
+{
+"170
+[; ;modbus.c: 170:       response[j] = holdingReg[i] >> 8;
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> >> *U + &U _holdingReg * -> _i `ux -> -> # *U &U _holdingReg `ui `ux -> 8 `i `uc ]
+"171
+[; ;modbus.c: 171:       j++;
+[e ++ _j -> -> 1 `i `uc ]
+"172
+[; ;modbus.c: 172:       response[j] = holdingReg[i];
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> *U + &U _holdingReg * -> _i `ux -> -> # *U &U _holdingReg `ui `ux `uc ]
+"173
+[; ;modbus.c: 173:       j++;
+[e ++ _j -> -> 1 `i `uc ]
+"174
+[; ;modbus.c: 174:     }
+}
+[e $U 878  ]
+"175
+[; ;modbus.c: 175:     else{
+[e :U 877 ]
+{
+"176
+[; ;modbus.c: 176:       response[j] = 0x00;
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> -> 0 `i `uc ]
+"177
+[; ;modbus.c: 177:       j++;
+[e ++ _j -> -> 1 `i `uc ]
+"178
+[; ;modbus.c: 178:       response[j] = holdingReg[i];
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> *U + &U _holdingReg * -> _i `ux -> -> # *U &U _holdingReg `ui `ux `uc ]
+"179
+[; ;modbus.c: 179:       j++;
+[e ++ _j -> -> 1 `i `uc ]
+"180
+[; ;modbus.c: 180:     }
+}
+[e :U 878 ]
+"181
+[; ;modbus.c: 181:   }
+}
+[e ++ _i -> -> 1 `i `ui ]
+[e :U 876 ]
+[e $ < _i + _rr_Address _rr_numRegs 873  ]
+[e :U 874 ]
+}
+"182
+[; ;modbus.c: 182:   crc = generateCRC(j+2);
+[e = _crc ( _generateCRC (1 -> + -> _j `i -> 2 `i `uc ]
+"183
+[; ;modbus.c: 183:   response[j] = crc >> 8;
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> >> _crc -> 8 `i `uc ]
+"184
+[; ;modbus.c: 184:   j++;
+[e ++ _j -> -> 1 `i `uc ]
+"185
+[; ;modbus.c: 185:   response[j] = crc;
+[e = *U + &U _response * -> _j `ux -> -> # *U &U _response `ui `ux -> _crc `uc ]
+"186
+[; ;modbus.c: 186:   j+=2;
+[e =+ _j -> -> 2 `i `uc ]
+"189
+[; ;modbus.c: 189:    do { LATAbits.LATA5 = 1; } while(0);
+[e :U 881 ]
+{
+[e = . . _LATAbits 0 5 -> -> 1 `i `uc ]
+}
+[e :U 880 ]
+"190
+[; ;modbus.c: 190:   for(i=0;i!=j;i++){
+{
+[e = _i -> -> 0 `i `ui ]
+[e $U 885  ]
+[e :U 882 ]
+{
+"191
+[; ;modbus.c: 191:   value (response[i]);
+[e ( _value (1 *U + &U _response * -> _i `ux -> -> # *U &U _response `ui `ux ]
+"192
+[; ;modbus.c: 192:   _delay((unsigned long)((50)*(16000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 16000000 `l `d .4000000.0 `ul ]
+"193
+[; ;modbus.c: 193:   }
+}
+[e ++ _i -> -> 1 `i `ui ]
+[e :U 885 ]
+[e $ != _i -> _j `ui 882  ]
+[e :U 883 ]
+}
+"194
+[; ;modbus.c: 194:   do { LATAbits.LATA5 = 0; } while(0);
+[e :U 888 ]
+{
+[e = . . _LATAbits 0 5 -> -> 0 `i `uc ]
+}
+[e :U 887 ]
+"195
+[; ;modbus.c: 195:   j=0;
+[e = _j -> -> 0 `i `uc ]
+"200
+[; ;modbus.c: 200: }
+[e :UE 872 ]
+}
+"202
+[; ;modbus.c: 202: void writeReg(void)
+[v _writeReg `(v ~T0 @X0 1 ef ]
+"203
+[; ;modbus.c: 203: {
+{
+[e :U _writeReg ]
+[f ]
+"207
+[; ;modbus.c: 207:   unsigned int wr_AddressLow = 0;
+[v _wr_AddressLow `ui ~T0 @X0 1 a ]
+[e = _wr_AddressLow -> -> 0 `i `ui ]
+"208
+[; ;modbus.c: 208:   unsigned int wr_AddressHigh = 0;
+[v _wr_AddressHigh `ui ~T0 @X0 1 a ]
+[e = _wr_AddressHigh -> -> 0 `i `ui ]
+"209
+[; ;modbus.c: 209:   unsigned int wr_Address = 0;
+[v _wr_Address `ui ~T0 @X0 1 a ]
+[e = _wr_Address -> -> 0 `i `ui ]
+"211
+[; ;modbus.c: 211:   unsigned int wr_valToWrite = 0;
+[v _wr_valToWrite `ui ~T0 @X0 1 a ]
+[e = _wr_valToWrite -> -> 0 `i `ui ]
+"212
+[; ;modbus.c: 212:   unsigned int wr_valToWriteLow = 0;
+[v _wr_valToWriteLow `ui ~T0 @X0 1 a ]
+[e = _wr_valToWriteLow -> -> 0 `i `ui ]
+"213
+[; ;modbus.c: 213:   unsigned int wr_valToWriteHigh = 0;
+[v _wr_valToWriteHigh `ui ~T0 @X0 1 a ]
+[e = _wr_valToWriteHigh -> -> 0 `i `ui ]
+"215
+[; ;modbus.c: 215:   unsigned int crc = 0;
+[v _crc `ui ~T0 @X0 1 a ]
+[e = _crc -> -> 0 `i `ui ]
+"216
+[; ;modbus.c: 216:   unsigned int i = 0;
+[v _i `ui ~T0 @X0 1 a ]
+[e = _i -> -> 0 `i `ui ]
+"219
+[; ;modbus.c: 219:   wr_Address = received[2];
+[e = _wr_Address -> *U + &U _received * -> -> -> 2 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"220
+[; ;modbus.c: 220:   wr_Address <<= 8;
+[e =<< _wr_Address -> -> 8 `i `ui ]
+"221
+[; ;modbus.c: 221:   wr_Address |= received[3];
+[e =| _wr_Address -> *U + &U _received * -> -> -> 3 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"223
+[; ;modbus.c: 223:   wr_AddressLow = received[3];
+[e = _wr_AddressLow -> *U + &U _received * -> -> -> 3 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"224
+[; ;modbus.c: 224:   wr_AddressHigh = received[2];
+[e = _wr_AddressHigh -> *U + &U _received * -> -> -> 2 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"227
+[; ;modbus.c: 227:   wr_valToWrite = received[4];
+[e = _wr_valToWrite -> *U + &U _received * -> -> -> 4 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"228
+[; ;modbus.c: 228:   wr_valToWrite <<= 8;
+[e =<< _wr_valToWrite -> -> 8 `i `ui ]
+"229
+[; ;modbus.c: 229:   wr_valToWrite |= received[5];
+[e =| _wr_valToWrite -> *U + &U _received * -> -> -> 5 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"231
+[; ;modbus.c: 231:   wr_valToWriteLow = received[5];
+[e = _wr_valToWriteLow -> *U + &U _received * -> -> -> 5 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"232
+[; ;modbus.c: 232:   wr_valToWriteHigh = received[4];
+[e = _wr_valToWriteHigh -> *U + &U _received * -> -> -> 4 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"234
+[; ;modbus.c: 234:   holdingReg[wr_Address] = wr_valToWrite;
+[e = *U + &U _holdingReg * -> _wr_Address `ux -> -> # *U &U _holdingReg `ui `ux _wr_valToWrite ]
+"238
+[; ;modbus.c: 238:   response[0] = (PORTC & 0x1F);
+[e = *U + &U _response * -> -> -> 0 `i `ui `ux -> -> # *U &U _response `ui `ux -> & -> _PORTC `i -> 31 `i `uc ]
+"239
+[; ;modbus.c: 239:   response[1] = 0x06;
+[e = *U + &U _response * -> -> -> 1 `i `ui `ux -> -> # *U &U _response `ui `ux -> -> 6 `i `uc ]
+"240
+[; ;modbus.c: 240:   response[3] = wr_AddressLow;
+[e = *U + &U _response * -> -> -> 3 `i `ui `ux -> -> # *U &U _response `ui `ux -> _wr_AddressLow `uc ]
+"241
+[; ;modbus.c: 241:   response[2] = wr_AddressHigh;
+[e = *U + &U _response * -> -> -> 2 `i `ui `ux -> -> # *U &U _response `ui `ux -> _wr_AddressHigh `uc ]
+"244
+[; ;modbus.c: 244:   response[4] = wr_valToWriteHigh;
+[e = *U + &U _response * -> -> -> 4 `i `ui `ux -> -> # *U &U _response `ui `ux -> _wr_valToWriteHigh `uc ]
+"245
+[; ;modbus.c: 245:   response[5] = wr_valToWriteLow;
+[e = *U + &U _response * -> -> -> 5 `i `ui `ux -> -> # *U &U _response `ui `ux -> _wr_valToWriteLow `uc ]
+"247
+[; ;modbus.c: 247:   crc = generateCRC(8);
+[e = _crc ( _generateCRC (1 -> -> 8 `i `uc ]
+"249
+[; ;modbus.c: 249:   response[6] = crc >> 8;
+[e = *U + &U _response * -> -> -> 6 `i `ui `ux -> -> # *U &U _response `ui `ux -> >> _crc -> 8 `i `uc ]
+"250
+[; ;modbus.c: 250:   response[7] = crc;
+[e = *U + &U _response * -> -> -> 7 `i `ui `ux -> -> # *U &U _response `ui `ux -> _crc `uc ]
+"252
+[; ;modbus.c: 252:     do { LATAbits.LATA5 = 1; } while(0);
+[e :U 892 ]
+{
+[e = . . _LATAbits 0 5 -> -> 1 `i `uc ]
+}
+[e :U 891 ]
+"253
+[; ;modbus.c: 253:   for(i=0;i!=9;i++){
+{
+[e = _i -> -> 0 `i `ui ]
+[e $ != _i -> -> 9 `i `ui 893  ]
+[e $U 894  ]
+[e :U 893 ]
+{
+"254
+[; ;modbus.c: 254:    value (response[i]);
+[e ( _value (1 *U + &U _response * -> _i `ux -> -> # *U &U _response `ui `ux ]
+"255
+[; ;modbus.c: 255:   _delay((unsigned long)((100)*(16000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 100 `i `d / -> -> 16000000 `l `d .4000000.0 `ul ]
+"256
+[; ;modbus.c: 256:   }
+}
+[e ++ _i -> -> 1 `i `ui ]
+[e $ != _i -> -> 9 `i `ui 893  ]
+[e :U 894 ]
+}
+"257
+[; ;modbus.c: 257:  do { LATAbits.LATA5 = 0; } while(0);
+[e :U 898 ]
+{
+[e = . . _LATAbits 0 5 -> -> 0 `i `uc ]
+}
+[e :U 897 ]
+"262
+[; ;modbus.c: 262: }
+[e :UE 889 ]
+}
+"264
+[; ;modbus.c: 264: void readCoil(void)
+[v _readCoil `(v ~T0 @X0 1 ef ]
+"265
+[; ;modbus.c: 265: {
+{
+[e :U _readCoil ]
+[f ]
+"269
+[; ;modbus.c: 269:   unsigned int rc_Address = 0;
+[v _rc_Address `ui ~T0 @X0 1 a ]
+[e = _rc_Address -> -> 0 `i `ui ]
+"270
+[; ;modbus.c: 270:   unsigned int rc_numCoils = 0;
+[v _rc_numCoils `ui ~T0 @X0 1 a ]
+[e = _rc_numCoils -> -> 0 `i `ui ]
+"271
+[; ;modbus.c: 271:   unsigned int crc = 0;
+[v _crc `ui ~T0 @X0 1 a ]
+[e = _crc -> -> 0 `i `ui ]
+"273
+[; ;modbus.c: 273:   unsigned char howManyBytes = 0;
+[v _howManyBytes `uc ~T0 @X0 1 a ]
+[e = _howManyBytes -> -> 0 `i `uc ]
+"274
+[; ;modbus.c: 274:   unsigned char remainder = 0;
+[v _remainder `uc ~T0 @X0 1 a ]
+[e = _remainder -> -> 0 `i `uc ]
+"275
+[; ;modbus.c: 275:   unsigned char lsb = 0;
+[v _lsb `uc ~T0 @X0 1 a ]
+[e = _lsb -> -> 0 `i `uc ]
+"276
+[; ;modbus.c: 276:   unsigned char i,j,k,l = 0;
+[v _i `uc ~T0 @X0 1 a ]
+[v _j `uc ~T0 @X0 1 a ]
+[v _k `uc ~T0 @X0 1 a ]
+[v _l `uc ~T0 @X0 1 a ]
+[e = _l -> -> 0 `i `uc ]
+"279
+[; ;modbus.c: 279:   rc_Address = received[2];
+[e = _rc_Address -> *U + &U _received * -> -> -> 2 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"280
+[; ;modbus.c: 280:   rc_Address <<=8;
+[e =<< _rc_Address -> -> 8 `i `ui ]
+"281
+[; ;modbus.c: 281:   rc_Address |= received[3];
+[e =| _rc_Address -> *U + &U _received * -> -> -> 3 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"284
+[; ;modbus.c: 284:   rc_numCoils = received[4];
+[e = _rc_numCoils -> *U + &U _received * -> -> -> 4 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"285
+[; ;modbus.c: 285:   rc_numCoils <<= 8;
+[e =<< _rc_numCoils -> -> 8 `i `ui ]
+"286
+[; ;modbus.c: 286:   rc_numCoils |= received[5];
+[e =| _rc_numCoils -> *U + &U _received * -> -> -> 5 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"288
+[; ;modbus.c: 288:   response[0] = (PORTC & 0x1F);
+[e = *U + &U _response * -> -> -> 0 `i `ui `ux -> -> # *U &U _response `ui `ux -> & -> _PORTC `i -> 31 `i `uc ]
+"289
+[; ;modbus.c: 289:   response[1] = 0x01;
+[e = *U + &U _response * -> -> -> 1 `i `ui `ux -> -> # *U &U _response `ui `ux -> -> 1 `i `uc ]
+"291
+[; ;modbus.c: 291:   howManyBytes = rc_numCoils/8;
+[e = _howManyBytes -> / _rc_numCoils -> -> 8 `i `ui `uc ]
+"292
+[; ;modbus.c: 292:   remainder = rc_numCoils % 8;
+[e = _remainder -> % _rc_numCoils -> -> 8 `i `ui `uc ]
+"294
+[; ;modbus.c: 294:   if(remainder){
+[e $ ! != -> _remainder `i -> 0 `i 900  ]
+{
+"295
+[; ;modbus.c: 295:     howManyBytes += 1;
+[e =+ _howManyBytes -> -> 1 `i `uc ]
+"296
+[; ;modbus.c: 296:   }
+}
+[e :U 900 ]
+"297
+[; ;modbus.c: 297:   response[2] = howManyBytes;
+[e = *U + &U _response * -> -> -> 2 `i `ui `ux -> -> # *U &U _response `ui `ux _howManyBytes ]
+"299
+[; ;modbus.c: 299:   l = rc_Address;
+[e = _l -> _rc_Address `uc ]
+"300
+[; ;modbus.c: 300:   k = 3;
+[e = _k -> -> 3 `i `uc ]
+"302
+[; ;modbus.c: 302:   for(i=howManyBytes; i!=0; i--){
+{
+[e = _i _howManyBytes ]
+[e $ != -> _i `i -> 0 `i 901  ]
+[e $U 902  ]
+[e :U 901 ]
+{
+"303
+[; ;modbus.c: 303:   if(i>1){
+[e $ ! > -> _i `i -> 1 `i 904  ]
+{
+"304
+[; ;modbus.c: 304:       for(j=0;j!=8;j++){
+{
+[e = _j -> -> 0 `i `uc ]
+[e $ != -> _j `i -> 8 `i 905  ]
+[e $U 906  ]
+[e :U 905 ]
+{
+"305
+[; ;modbus.c: 305:     if(coils[l]){
+[e $ ! != -> *U + &U _coils * -> _l `ux -> -> # *U &U _coils `ui `ux `i -> 0 `i 908  ]
+{
+"306
+[; ;modbus.c: 306:      lsb = 1;
+[e = _lsb -> -> 1 `i `uc ]
+"307
+[; ;modbus.c: 307:     }
+}
+[e $U 909  ]
+"308
+[; ;modbus.c: 308:     else{
+[e :U 908 ]
+{
+"309
+[; ;modbus.c: 309:           lsb = 0;
+[e = _lsb -> -> 0 `i `uc ]
+"310
+[; ;modbus.c: 310:     }
+}
+[e :U 909 ]
+"311
+[; ;modbus.c: 311:     response[k] ^= (lsb << j);
+[e =^ *U + &U _response * -> _k `ux -> -> # *U &U _response `ui `ux -> << -> _lsb `i -> _j `i `uc ]
+"312
+[; ;modbus.c: 312:     l++;
+[e ++ _l -> -> 1 `i `uc ]
+"313
+[; ;modbus.c: 313:      }
+}
+[e ++ _j -> -> 1 `i `uc ]
+[e $ != -> _j `i -> 8 `i 905  ]
+[e :U 906 ]
+}
+"314
+[; ;modbus.c: 314:    k++;
+[e ++ _k -> -> 1 `i `uc ]
+"315
+[; ;modbus.c: 315:    }
+}
+[e $U 910  ]
+"316
+[; ;modbus.c: 316:   else{
+[e :U 904 ]
+{
+"317
+[; ;modbus.c: 317:    for(j=0;j!=remainder;j++){
+{
+[e = _j -> -> 0 `i `uc ]
+[e $U 914  ]
+[e :U 911 ]
+{
+"318
+[; ;modbus.c: 318:     if(coils[l]){
+[e $ ! != -> *U + &U _coils * -> _l `ux -> -> # *U &U _coils `ui `ux `i -> 0 `i 915  ]
+{
+"319
+[; ;modbus.c: 319:      lsb = 1;
+[e = _lsb -> -> 1 `i `uc ]
+"320
+[; ;modbus.c: 320:     }
+}
+[e $U 916  ]
+"321
+[; ;modbus.c: 321:     else{
+[e :U 915 ]
+{
+"322
+[; ;modbus.c: 322:           lsb = 0;
+[e = _lsb -> -> 0 `i `uc ]
+"323
+[; ;modbus.c: 323:     }
+}
+[e :U 916 ]
+"324
+[; ;modbus.c: 324:         response[k] ^= (lsb << j);
+[e =^ *U + &U _response * -> _k `ux -> -> # *U &U _response `ui `ux -> << -> _lsb `i -> _j `i `uc ]
+"325
+[; ;modbus.c: 325:     l++;
+[e ++ _l -> -> 1 `i `uc ]
+"326
+[; ;modbus.c: 326:    }
+}
+[e ++ _j -> -> 1 `i `uc ]
+[e :U 914 ]
+[e $ != -> _j `i -> _remainder `i 911  ]
+[e :U 912 ]
+}
+"327
+[; ;modbus.c: 327:    k++;
+[e ++ _k -> -> 1 `i `uc ]
+"328
+[; ;modbus.c: 328:   }
+}
+[e :U 910 ]
+"329
+[; ;modbus.c: 329:   }
+}
+[e -- _i -> -> 1 `i `uc ]
+[e $ != -> _i `i -> 0 `i 901  ]
+[e :U 902 ]
+}
+"330
+[; ;modbus.c: 330:   crc = generateCRC(k+2);
+[e = _crc ( _generateCRC (1 -> + -> _k `i -> 2 `i `uc ]
+"332
+[; ;modbus.c: 332:   response[k] = crc >> 8;
+[e = *U + &U _response * -> _k `ux -> -> # *U &U _response `ui `ux -> >> _crc -> 8 `i `uc ]
+"333
+[; ;modbus.c: 333:   response[k+1] = crc;
+[e = *U + &U _response * -> -> + -> _k `i -> 1 `i `ui `ux -> -> # *U &U _response `ui `ux -> _crc `uc ]
+"335
+[; ;modbus.c: 335:      do { LATAbits.LATA5 = 1; } while(0);
+[e :U 919 ]
+{
+[e = . . _LATAbits 0 5 -> -> 1 `i `uc ]
+}
+[e :U 918 ]
+"336
+[; ;modbus.c: 336:   for(i=0;i!=(k+3);i++){
+{
+[e = _i -> -> 0 `i `uc ]
+[e $U 923  ]
+[e :U 920 ]
+{
+"337
+[; ;modbus.c: 337:     value (response[i]);
+[e ( _value (1 *U + &U _response * -> _i `ux -> -> # *U &U _response `ui `ux ]
+"338
+[; ;modbus.c: 338:   _delay((unsigned long)((100)*(16000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 100 `i `d / -> -> 16000000 `l `d .4000000.0 `ul ]
+"339
+[; ;modbus.c: 339:   }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 923 ]
+[e $ != -> _i `i + -> _k `i -> 3 `i 920  ]
+[e :U 921 ]
+}
+"340
+[; ;modbus.c: 340:  do { LATAbits.LATA5 = 0; } while(0);
+[e :U 926 ]
+{
+[e = . . _LATAbits 0 5 -> -> 0 `i `uc ]
+}
+[e :U 925 ]
+"344
+[; ;modbus.c: 344: }
+[e :UE 899 ]
+}
+"346
+[; ;modbus.c: 346: void readInputCoil(void)
+[v _readInputCoil `(v ~T0 @X0 1 ef ]
+"347
+[; ;modbus.c: 347: {
+{
+[e :U _readInputCoil ]
+[f ]
+"351
+[; ;modbus.c: 351:   unsigned int rc_Address = 0;
+[v _rc_Address `ui ~T0 @X0 1 a ]
+[e = _rc_Address -> -> 0 `i `ui ]
+"352
+[; ;modbus.c: 352:   unsigned int rc_numCoils = 0;
+[v _rc_numCoils `ui ~T0 @X0 1 a ]
+[e = _rc_numCoils -> -> 0 `i `ui ]
+"353
+[; ;modbus.c: 353:   unsigned int crc = 0;
+[v _crc `ui ~T0 @X0 1 a ]
+[e = _crc -> -> 0 `i `ui ]
+"355
+[; ;modbus.c: 355:   unsigned char howManyBytes = 0;
+[v _howManyBytes `uc ~T0 @X0 1 a ]
+[e = _howManyBytes -> -> 0 `i `uc ]
+"356
+[; ;modbus.c: 356:   unsigned char remainder = 0;
+[v _remainder `uc ~T0 @X0 1 a ]
+[e = _remainder -> -> 0 `i `uc ]
+"357
+[; ;modbus.c: 357:   unsigned char lsb = 0;
+[v _lsb `uc ~T0 @X0 1 a ]
+[e = _lsb -> -> 0 `i `uc ]
+"358
+[; ;modbus.c: 358:   unsigned char i,j,k,l = 0;
+[v _i `uc ~T0 @X0 1 a ]
+[v _j `uc ~T0 @X0 1 a ]
+[v _k `uc ~T0 @X0 1 a ]
+[v _l `uc ~T0 @X0 1 a ]
+[e = _l -> -> 0 `i `uc ]
+"361
+[; ;modbus.c: 361:   rc_Address = received[2];
+[e = _rc_Address -> *U + &U _received * -> -> -> 2 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"362
+[; ;modbus.c: 362:   rc_Address <<=8;
+[e =<< _rc_Address -> -> 8 `i `ui ]
+"363
+[; ;modbus.c: 363:   rc_Address |= received[3];
+[e =| _rc_Address -> *U + &U _received * -> -> -> 3 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"366
+[; ;modbus.c: 366:   rc_numCoils = received[4];
+[e = _rc_numCoils -> *U + &U _received * -> -> -> 4 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"367
+[; ;modbus.c: 367:   rc_numCoils <<= 8;
+[e =<< _rc_numCoils -> -> 8 `i `ui ]
+"368
+[; ;modbus.c: 368:   rc_numCoils |= received[5];
+[e =| _rc_numCoils -> *U + &U _received * -> -> -> 5 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"370
+[; ;modbus.c: 370:   response[0] = (PORTC & 0x1F);
+[e = *U + &U _response * -> -> -> 0 `i `ui `ux -> -> # *U &U _response `ui `ux -> & -> _PORTC `i -> 31 `i `uc ]
+"371
+[; ;modbus.c: 371:   response[1] = 0x02;
+[e = *U + &U _response * -> -> -> 1 `i `ui `ux -> -> # *U &U _response `ui `ux -> -> 2 `i `uc ]
+"373
+[; ;modbus.c: 373:   howManyBytes = rc_numCoils/8;
+[e = _howManyBytes -> / _rc_numCoils -> -> 8 `i `ui `uc ]
+"374
+[; ;modbus.c: 374:   remainder = rc_numCoils % 8;
+[e = _remainder -> % _rc_numCoils -> -> 8 `i `ui `uc ]
+"376
+[; ;modbus.c: 376:   if(remainder){
+[e $ ! != -> _remainder `i -> 0 `i 928  ]
+{
+"377
+[; ;modbus.c: 377:     howManyBytes += 1;
+[e =+ _howManyBytes -> -> 1 `i `uc ]
+"378
+[; ;modbus.c: 378:   }
+}
+[e :U 928 ]
+"379
+[; ;modbus.c: 379:   response[2] = howManyBytes;
+[e = *U + &U _response * -> -> -> 2 `i `ui `ux -> -> # *U &U _response `ui `ux _howManyBytes ]
+"381
+[; ;modbus.c: 381:   l = rc_Address;
+[e = _l -> _rc_Address `uc ]
+"382
+[; ;modbus.c: 382:   k = 3;
+[e = _k -> -> 3 `i `uc ]
+"384
+[; ;modbus.c: 384:   for(i=howManyBytes; i!=0; i--){
+{
+[e = _i _howManyBytes ]
+[e $ != -> _i `i -> 0 `i 929  ]
+[e $U 930  ]
+[e :U 929 ]
+{
+"385
+[; ;modbus.c: 385:   if(i>1){
+[e $ ! > -> _i `i -> 1 `i 932  ]
+{
+"386
+[; ;modbus.c: 386:       for(j=0;j!=8;j++){
+{
+[e = _j -> -> 0 `i `uc ]
+[e $ != -> _j `i -> 8 `i 933  ]
+[e $U 934  ]
+[e :U 933 ]
+{
+"387
+[; ;modbus.c: 387:     if(coils[l]){
+[e $ ! != -> *U + &U _coils * -> _l `ux -> -> # *U &U _coils `ui `ux `i -> 0 `i 936  ]
+{
+"388
+[; ;modbus.c: 388:      lsb = 1;
+[e = _lsb -> -> 1 `i `uc ]
+"389
+[; ;modbus.c: 389:     }
+}
+[e $U 937  ]
+"390
+[; ;modbus.c: 390:     else{
+[e :U 936 ]
+{
+"391
+[; ;modbus.c: 391:           lsb = 0;
+[e = _lsb -> -> 0 `i `uc ]
+"392
+[; ;modbus.c: 392:     }
+}
+[e :U 937 ]
+"393
+[; ;modbus.c: 393:     response[k] ^= (lsb << j);
+[e =^ *U + &U _response * -> _k `ux -> -> # *U &U _response `ui `ux -> << -> _lsb `i -> _j `i `uc ]
+"394
+[; ;modbus.c: 394:     l++;
+[e ++ _l -> -> 1 `i `uc ]
+"395
+[; ;modbus.c: 395:      }
+}
+[e ++ _j -> -> 1 `i `uc ]
+[e $ != -> _j `i -> 8 `i 933  ]
+[e :U 934 ]
+}
+"396
+[; ;modbus.c: 396:    k++;
+[e ++ _k -> -> 1 `i `uc ]
+"397
+[; ;modbus.c: 397:    }
+}
+[e $U 938  ]
+"398
+[; ;modbus.c: 398:   else{
+[e :U 932 ]
+{
+"399
+[; ;modbus.c: 399:    for(j=0;j!=remainder;j++){
+{
+[e = _j -> -> 0 `i `uc ]
+[e $U 942  ]
+[e :U 939 ]
+{
+"400
+[; ;modbus.c: 400:     if(coils[l]){
+[e $ ! != -> *U + &U _coils * -> _l `ux -> -> # *U &U _coils `ui `ux `i -> 0 `i 943  ]
+{
+"401
+[; ;modbus.c: 401:      lsb = 1;
+[e = _lsb -> -> 1 `i `uc ]
+"402
+[; ;modbus.c: 402:     }
+}
+[e $U 944  ]
+"403
+[; ;modbus.c: 403:     else{
+[e :U 943 ]
+{
+"404
+[; ;modbus.c: 404:           lsb = 0;
+[e = _lsb -> -> 0 `i `uc ]
+"405
+[; ;modbus.c: 405:     }
+}
+[e :U 944 ]
+"406
+[; ;modbus.c: 406:         response[k] ^= (lsb << j);
+[e =^ *U + &U _response * -> _k `ux -> -> # *U &U _response `ui `ux -> << -> _lsb `i -> _j `i `uc ]
+"407
+[; ;modbus.c: 407:     l++;
+[e ++ _l -> -> 1 `i `uc ]
+"408
+[; ;modbus.c: 408:    }
+}
+[e ++ _j -> -> 1 `i `uc ]
+[e :U 942 ]
+[e $ != -> _j `i -> _remainder `i 939  ]
+[e :U 940 ]
+}
+"409
+[; ;modbus.c: 409:    k++;
+[e ++ _k -> -> 1 `i `uc ]
+"410
+[; ;modbus.c: 410:   }
+}
+[e :U 938 ]
+"411
+[; ;modbus.c: 411:   }
+}
+[e -- _i -> -> 1 `i `uc ]
+[e $ != -> _i `i -> 0 `i 929  ]
+[e :U 930 ]
+}
+"412
+[; ;modbus.c: 412:   crc = generateCRC(k+2);
+[e = _crc ( _generateCRC (1 -> + -> _k `i -> 2 `i `uc ]
+"414
+[; ;modbus.c: 414:   response[k] = crc >> 8;
+[e = *U + &U _response * -> _k `ux -> -> # *U &U _response `ui `ux -> >> _crc -> 8 `i `uc ]
+"415
+[; ;modbus.c: 415:   response[k+1] = crc;
+[e = *U + &U _response * -> -> + -> _k `i -> 1 `i `ui `ux -> -> # *U &U _response `ui `ux -> _crc `uc ]
+"417
+[; ;modbus.c: 417:      do { LATAbits.LATA5 = 1; } while(0);
+[e :U 947 ]
+{
+[e = . . _LATAbits 0 5 -> -> 1 `i `uc ]
+}
+[e :U 946 ]
+"418
+[; ;modbus.c: 418:   for(i=0;i!=(k+3);i++){
+{
+[e = _i -> -> 0 `i `uc ]
+[e $U 951  ]
+[e :U 948 ]
+{
+"419
+[; ;modbus.c: 419:       value (response[i]);
+[e ( _value (1 *U + &U _response * -> _i `ux -> -> # *U &U _response `ui `ux ]
+"420
+[; ;modbus.c: 420:   _delay((unsigned long)((100)*(16000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 100 `i `d / -> -> 16000000 `l `d .4000000.0 `ul ]
+"421
+[; ;modbus.c: 421:   }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 951 ]
+[e $ != -> _i `i + -> _k `i -> 3 `i 948  ]
+[e :U 949 ]
+}
+"422
+[; ;modbus.c: 422:    do { LATAbits.LATA5 = 0; } while(0);
+[e :U 954 ]
+{
+[e = . . _LATAbits 0 5 -> -> 0 `i `uc ]
+}
+[e :U 953 ]
+"427
+[; ;modbus.c: 427: }
+[e :UE 927 ]
+}
+"429
+[; ;modbus.c: 429: void writeCoil(void)
+[v _writeCoil `(v ~T0 @X0 1 ef ]
+"430
+[; ;modbus.c: 430: {
+{
+[e :U _writeCoil ]
+[f ]
+"434
+[; ;modbus.c: 434:   unsigned int wc_AddressLow = 0;
+[v _wc_AddressLow `ui ~T0 @X0 1 a ]
+[e = _wc_AddressLow -> -> 0 `i `ui ]
+"435
+[; ;modbus.c: 435:   unsigned int wc_AddressHigh = 0;
+[v _wc_AddressHigh `ui ~T0 @X0 1 a ]
+[e = _wc_AddressHigh -> -> 0 `i `ui ]
+"436
+[; ;modbus.c: 436:   unsigned int wc_Address = 0;
+[v _wc_Address `ui ~T0 @X0 1 a ]
+[e = _wc_Address -> -> 0 `i `ui ]
+"438
+[; ;modbus.c: 438:   unsigned int wc_valToWrite = 0;
+[v _wc_valToWrite `ui ~T0 @X0 1 a ]
+[e = _wc_valToWrite -> -> 0 `i `ui ]
+"439
+[; ;modbus.c: 439:   unsigned int wc_valToWriteLow = 0;
+[v _wc_valToWriteLow `ui ~T0 @X0 1 a ]
+[e = _wc_valToWriteLow -> -> 0 `i `ui ]
+"440
+[; ;modbus.c: 440:   unsigned int wc_valToWriteHigh = 0;
+[v _wc_valToWriteHigh `ui ~T0 @X0 1 a ]
+[e = _wc_valToWriteHigh -> -> 0 `i `ui ]
+"441
+[; ;modbus.c: 441:   int i = 0;
+[v _i `i ~T0 @X0 1 a ]
+[e = _i -> 0 `i ]
+"442
+[; ;modbus.c: 442:   unsigned int crc = 0;
+[v _crc `ui ~T0 @X0 1 a ]
+[e = _crc -> -> 0 `i `ui ]
+"445
+[; ;modbus.c: 445:   wc_Address = received[2];
+[e = _wc_Address -> *U + &U _received * -> -> -> 2 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"446
+[; ;modbus.c: 446:   wc_Address <<= 8;
+[e =<< _wc_Address -> -> 8 `i `ui ]
+"447
+[; ;modbus.c: 447:   wc_Address |= received[3];
+[e =| _wc_Address -> *U + &U _received * -> -> -> 3 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"449
+[; ;modbus.c: 449:   wc_AddressLow = received[3];
+[e = _wc_AddressLow -> *U + &U _received * -> -> -> 3 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"450
+[; ;modbus.c: 450:   wc_AddressHigh = received[2];
+[e = _wc_AddressHigh -> *U + &U _received * -> -> -> 2 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"453
+[; ;modbus.c: 453:   wc_valToWrite = received[4];
+[e = _wc_valToWrite -> *U + &U _received * -> -> -> 4 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"454
+[; ;modbus.c: 454:   wc_valToWrite <<= 8;
+[e =<< _wc_valToWrite -> -> 8 `i `ui ]
+"455
+[; ;modbus.c: 455:   wc_valToWrite |= received[5];
+[e =| _wc_valToWrite -> *U + &U _received * -> -> -> 5 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"457
+[; ;modbus.c: 457:   wc_valToWriteLow = received[5];
+[e = _wc_valToWriteLow -> *U + &U _received * -> -> -> 5 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"458
+[; ;modbus.c: 458:   wc_valToWriteHigh = received[4];
+[e = _wc_valToWriteHigh -> *U + &U _received * -> -> -> 4 `i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"460
+[; ;modbus.c: 460:   if(wc_valToWrite){
+[e $ ! != _wc_valToWrite -> -> 0 `i `ui 956  ]
+{
+"461
+[; ;modbus.c: 461:     coils[wc_Address] = 0xFF;
+[e = *U + &U _coils * -> _wc_Address `ux -> -> # *U &U _coils `ui `ux -> -> 255 `i `uc ]
+"462
+[; ;modbus.c: 462:   }
+}
+[e $U 957  ]
+"463
+[; ;modbus.c: 463:   else{
+[e :U 956 ]
+{
+"464
+[; ;modbus.c: 464:     coils[wc_Address] = 0x00;
+[e = *U + &U _coils * -> _wc_Address `ux -> -> # *U &U _coils `ui `ux -> -> 0 `i `uc ]
+"465
+[; ;modbus.c: 465:   }
+}
+[e :U 957 ]
+"467
+[; ;modbus.c: 467:   response[0] = (PORTC & 0x1F);
+[e = *U + &U _response * -> -> -> 0 `i `ui `ux -> -> # *U &U _response `ui `ux -> & -> _PORTC `i -> 31 `i `uc ]
+"468
+[; ;modbus.c: 468:   response[1] = 0x02;
+[e = *U + &U _response * -> -> -> 1 `i `ui `ux -> -> # *U &U _response `ui `ux -> -> 2 `i `uc ]
+"469
+[; ;modbus.c: 469:   response[3] = wc_AddressLow;
+[e = *U + &U _response * -> -> -> 3 `i `ui `ux -> -> # *U &U _response `ui `ux -> _wc_AddressLow `uc ]
+"470
+[; ;modbus.c: 470:   response[2] = wc_AddressHigh;
+[e = *U + &U _response * -> -> -> 2 `i `ui `ux -> -> # *U &U _response `ui `ux -> _wc_AddressHigh `uc ]
+"473
+[; ;modbus.c: 473:   response[4] = wc_valToWriteHigh;
+[e = *U + &U _response * -> -> -> 4 `i `ui `ux -> -> # *U &U _response `ui `ux -> _wc_valToWriteHigh `uc ]
+"474
+[; ;modbus.c: 474:   response[5] = wc_valToWriteLow;
+[e = *U + &U _response * -> -> -> 5 `i `ui `ux -> -> # *U &U _response `ui `ux -> _wc_valToWriteLow `uc ]
+"476
+[; ;modbus.c: 476:   crc = generateCRC(8);
+[e = _crc ( _generateCRC (1 -> -> 8 `i `uc ]
+"478
+[; ;modbus.c: 478:   response[6] = crc >> 8;
+[e = *U + &U _response * -> -> -> 6 `i `ui `ux -> -> # *U &U _response `ui `ux -> >> _crc -> 8 `i `uc ]
+"479
+[; ;modbus.c: 479:   response[7] = crc;
+[e = *U + &U _response * -> -> -> 7 `i `ui `ux -> -> # *U &U _response `ui `ux -> _crc `uc ]
+"481
+[; ;modbus.c: 481:  do { LATAbits.LATA5 = 1; } while(0);
+[e :U 960 ]
+{
+[e = . . _LATAbits 0 5 -> -> 1 `i `uc ]
+}
+[e :U 959 ]
+"483
+[; ;modbus.c: 483:   for(i=0;i!=9;i++){
+{
+[e = _i -> 0 `i ]
+[e $ != _i -> 9 `i 961  ]
+[e $U 962  ]
+[e :U 961 ]
+{
+"484
+[; ;modbus.c: 484:    value (response[i]);
+[e ( _value (1 *U + &U _response * -> -> _i `ui `ux -> -> # *U &U _response `ui `ux ]
+"485
+[; ;modbus.c: 485:   _delay((unsigned long)((50)*(16000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 16000000 `l `d .4000000.0 `ul ]
+"487
+[; ;modbus.c: 487:   }
+}
+[e ++ _i -> 1 `i ]
+[e $ != _i -> 9 `i 961  ]
+[e :U 962 ]
+}
+"488
+[; ;modbus.c: 488:    do { LATAbits.LATA5 = 0; } while(0);
+[e :U 966 ]
+{
+[e = . . _LATAbits 0 5 -> -> 0 `i `uc ]
+}
+[e :U 965 ]
+"490
+[; ;modbus.c: 490: }
+[e :UE 955 ]
+}
+"492
+[; ;modbus.c: 492: unsigned int generateCRC(unsigned char messageLength)
+[v _generateCRC `(ui ~T0 @X0 1 ef1`uc ]
+"493
+[; ;modbus.c: 493: {
+{
+[e :U _generateCRC ]
+"492
+[; ;modbus.c: 492: unsigned int generateCRC(unsigned char messageLength)
+[v _messageLength `uc ~T0 @X0 1 r1 ]
+"493
+[; ;modbus.c: 493: {
+[f ]
+"494
+[; ;modbus.c: 494: unsigned int crc = 0xFFFF;
+[v _crc `ui ~T0 @X0 1 a ]
+[e = _crc -> 65535 `ui ]
+"495
+[; ;modbus.c: 495: unsigned int crcHigh = 0;
+[v _crcHigh `ui ~T0 @X0 1 a ]
+[e = _crcHigh -> -> 0 `i `ui ]
+"496
+[; ;modbus.c: 496: unsigned int crcLow = 0;
+[v _crcLow `ui ~T0 @X0 1 a ]
+[e = _crcLow -> -> 0 `i `ui ]
+"497
+[; ;modbus.c: 497: int i,j = 0;
+[v _i `i ~T0 @X0 1 a ]
+[v _j `i ~T0 @X0 1 a ]
+[e = _j -> 0 `i ]
+"499
+[; ;modbus.c: 499:   for(i=0;i<messageLength-2;i++){
+{
+[e = _i -> 0 `i ]
+[e $U 971  ]
+[e :U 968 ]
+{
+"500
+[; ;modbus.c: 500:     crc ^= response[i];
+[e =^ _crc -> *U + &U _response * -> -> _i `ui `ux -> -> # *U &U _response `ui `ux `ui ]
+"501
+[; ;modbus.c: 501:     for(j=8; j!=0; j--){
+{
+[e = _j -> 8 `i ]
+[e $ != _j -> 0 `i 972  ]
+[e $U 973  ]
+[e :U 972 ]
+{
+"502
+[; ;modbus.c: 502:       if((crc & 0x0001) != 0){
+[e $ ! != & _crc -> -> 1 `i `ui -> -> 0 `i `ui 975  ]
+{
+"503
+[; ;modbus.c: 503:         crc >>= 1;
+[e =>> _crc -> -> 1 `i `ui ]
+"504
+[; ;modbus.c: 504:         crc ^= 0xA001;
+[e =^ _crc -> 40961 `ui ]
+"505
+[; ;modbus.c: 505:       }
+}
+[e $U 976  ]
+"506
+[; ;modbus.c: 506:       else{
+[e :U 975 ]
+{
+"507
+[; ;modbus.c: 507:         crc >>= 1;
+[e =>> _crc -> -> 1 `i `ui ]
+"508
+[; ;modbus.c: 508:       }
+}
+[e :U 976 ]
+"509
+[; ;modbus.c: 509:     }
+}
+[e -- _j -> 1 `i ]
+[e $ != _j -> 0 `i 972  ]
+[e :U 973 ]
+}
+"510
+[; ;modbus.c: 510:   }
+}
+[e ++ _i -> 1 `i ]
+[e :U 971 ]
+[e $ < _i - -> _messageLength `i -> 2 `i 968  ]
+[e :U 969 ]
+}
+"512
+[; ;modbus.c: 512: crcHigh = (crc & 0x00FF) <<8;
+[e = _crcHigh << & _crc -> -> 255 `i `ui -> 8 `i ]
+"513
+[; ;modbus.c: 513: crcLow = (crc & 0xFF00) >>8;
+[e = _crcLow >> & _crc -> 65280 `ui -> 8 `i ]
+"514
+[; ;modbus.c: 514: crcHigh |= crcLow;
+[e =| _crcHigh _crcLow ]
+"515
+[; ;modbus.c: 515: crc = crcHigh;
+[e = _crc _crcHigh ]
+"516
+[; ;modbus.c: 516: return crc;
+[e ) _crc ]
+[e $UE 967  ]
+"517
+[; ;modbus.c: 517: }
+[e :UE 967 ]
+}
+"519
+[; ;modbus.c: 519: unsigned char checkCRC(void)
+[v _checkCRC `(uc ~T0 @X0 1 ef ]
+"520
+[; ;modbus.c: 520: {
+{
+[e :U _checkCRC ]
+[f ]
+"521
+[; ;modbus.c: 521:   unsigned int crc = 0xFFFF;
+[v _crc `ui ~T0 @X0 1 a ]
+[e = _crc -> 65535 `ui ]
+"522
+[; ;modbus.c: 522:   unsigned int crcHigh = 0;
+[v _crcHigh `ui ~T0 @X0 1 a ]
+[e = _crcHigh -> -> 0 `i `ui ]
+"523
+[; ;modbus.c: 523:   unsigned int crcLow = 0;
+[v _crcLow `ui ~T0 @X0 1 a ]
+[e = _crcLow -> -> 0 `i `ui ]
+"524
+[; ;modbus.c: 524:   int i,j = 0;
+[v _i `i ~T0 @X0 1 a ]
+[v _j `i ~T0 @X0 1 a ]
+[e = _j -> 0 `i ]
+"526
+[; ;modbus.c: 526:     for(i=0;i<messageLength-2;i++){
+{
+[e = _i -> 0 `i ]
+[e $U 981  ]
+[e :U 978 ]
+{
+"527
+[; ;modbus.c: 527:       crc ^= received[i];
+[e =^ _crc -> *U + &U _received * -> -> _i `ui `ux -> -> # *U &U _received `ui `ux `ui ]
+"528
+[; ;modbus.c: 528:       for(j=8; j!=0; j--){
+{
+[e = _j -> 8 `i ]
+[e $ != _j -> 0 `i 982  ]
+[e $U 983  ]
+[e :U 982 ]
+{
+"529
+[; ;modbus.c: 529:         if((crc & 0x0001) != 0){
+[e $ ! != & _crc -> -> 1 `i `ui -> -> 0 `i `ui 985  ]
+{
+"530
+[; ;modbus.c: 530:           crc >>= 1;
+[e =>> _crc -> -> 1 `i `ui ]
+"531
+[; ;modbus.c: 531:           crc ^= 0xA001;
+[e =^ _crc -> 40961 `ui ]
+"532
+[; ;modbus.c: 532:         }
+}
+[e $U 986  ]
+"533
+[; ;modbus.c: 533:         else{
+[e :U 985 ]
+{
+"534
+[; ;modbus.c: 534:           crc >>= 1;
+[e =>> _crc -> -> 1 `i `ui ]
+"535
+[; ;modbus.c: 535:         }
+}
+[e :U 986 ]
+"536
+[; ;modbus.c: 536:       }
+}
+[e -- _j -> 1 `i ]
+[e $ != _j -> 0 `i 982  ]
+[e :U 983 ]
+}
+"537
+[; ;modbus.c: 537:     }
+}
+[e ++ _i -> 1 `i ]
+[e :U 981 ]
+[e $ < _i - -> _messageLength `i -> 2 `i 978  ]
+[e :U 979 ]
+}
+"539
+[; ;modbus.c: 539:   crcHigh = (crc & 0x00FF);
+[e = _crcHigh & _crc -> -> 255 `i `ui ]
+"540
+[; ;modbus.c: 540:   crcLow = (crc & 0xFF00) >>8;
+[e = _crcLow >> & _crc -> 65280 `ui -> 8 `i ]
+"541
+[; ;modbus.c: 541:   if((crcHigh == received[i])&&(crcLow == received[i+1]))
+[e $ ! && == _crcHigh -> *U + &U _received * -> -> _i `ui `ux -> -> # *U &U _received `ui `ux `ui == _crcLow -> *U + &U _received * -> -> + _i -> 1 `i `ui `ux -> -> # *U &U _received `ui `ux `ui 987  ]
+"542
+[; ;modbus.c: 542:   {
+{
+"543
+[; ;modbus.c: 543:     return 1;
+[e ) -> -> 1 `i `uc ]
+[e $UE 977  ]
+"544
+[; ;modbus.c: 544:   }
+}
+[e $U 988  ]
+"545
+[; ;modbus.c: 545:   else{
+[e :U 987 ]
+{
+"546
+[; ;modbus.c: 546:     return 0;
+[e ) -> -> 0 `i `uc ]
+[e $UE 977  ]
+"547
+[; ;modbus.c: 547:   }
+}
+[e :U 988 ]
+"550
+[; ;modbus.c: 550: }
+[e :UE 977 ]
+}
